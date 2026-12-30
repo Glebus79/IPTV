@@ -42,7 +42,7 @@ ALLOWED_HOSTS = {
 CURL = "/opt/bin/curl"
 
 def validate_url(url):
-    if not isinstance(url, str) or len(url) > 4096 or any(ord(c) < 33 or ord(c) == 127 for c in url):
+    if not isinstance(url, str) or len(url) > 4096 or "\\" in url or any(ord(c) < 33 or ord(c) == 127 for c in url):
         raise ValueError("Invalid URL")
     p = urlsplit(url)
     if p.scheme not in ("http", "https") or p.username is not None or p.password is not None or p.fragment:
@@ -53,6 +53,8 @@ def validate_url(url):
     port = p.port or (443 if p.scheme == "https" else 80)
     if port != (443 if p.scheme == "https" else 80) and not (host == "185.23.80.23" and p.scheme == "http" and port == 8080):
         raise ValueError("Port not allowed")
+    if p.netloc.lower() not in (host, "%s:%d" % (host, port)):
+        raise ValueError("Invalid authority")
     addresses = sorted({r[4][0] for r in socket.getaddrinfo(host, port, socket.AF_INET, socket.SOCK_STREAM)})
     if not addresses:
         raise ValueError("No IPv4 address")
@@ -113,6 +115,13 @@ def tool_http_probe(args):
                 mp4 = len(data) >= 8 and data[4:8] in (b"ftyp", b"styp", b"moof", b"sidx")
                 out["media_format"] = "MPEG-TS" if ts else "fMP4" if mp4 else "unconfirmed"
                 out["ok"] = out["ok"] and (ts or mp4)
+            elif mode == "status" and host == "ipinfo.io" and urlsplit(url).path == "/json" and out["ok"]:
+                try:
+                    geo = json.loads(data.decode("utf-8"))
+                    out["egress_country"] = geo.get("country")
+                    out["egress_city"] = geo.get("city")
+                except (ValueError, TypeError, AttributeError):
+                    pass
         return json.dumps(out, ensure_ascii=False)
 '''
 
