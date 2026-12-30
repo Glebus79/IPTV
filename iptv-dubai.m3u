@@ -1,65 +1,69 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Россия 1" tvg-chno="1" group-title="ТВ",01 Россия 1
-https://live.smotrim.ru/vgtrk/0/russia1-hd/792000_576p.m3u8
-#EXTINF:-1 tvg-name="НТВ" tvg-chno="2" group-title="ТВ",02 НТВ
-https://cdn.ntv.ru/ntv0/tracks-v5a1/mono.m3u8
-#EXTINF:-1 tvg-name="Россия Культура" tvg-chno="3" group-title="ТВ",03 Россия Культура
+#EXTINF:-1 tvg-name="Первый канал HD" tvg-chno="1" group-title="ТВ",01 Первый канал HD
+https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8
+#EXTINF:-1 tvg-name="Россия 1 HD" tvg-chno="2" group-title="ТВ",02 Россия 1 HD
+https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
+#EXTINF:-1 tvg-name="НТВ HD" tvg-chno="3" group-title="ТВ",03 НТВ HD
+https://cdn.ntv.ru/ntv0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Россия Культура HD" tvg-chno="4" group-title="ТВ",04 Россия Культура HD
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-name="Россия 24" tvg-chno="4" group-title="ТВ",04 Россия 24
-https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
-#EXTINF:-1 tvg-name="Карусель" tvg-chno="5" group-title="ТВ",05 Карусель
+#EXTINF:-1 tvg-name="Россия 24 HD" tvg-chno="5" group-title="ТВ",05 Россия 24 HD
+https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
+#EXTINF:-1 tvg-name="Карусель" tvg-chno="6" group-title="ТВ",06 Карусель
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
-#EXTINF:-1 tvg-name="ТВ Центр" tvg-chno="6" group-title="ТВ",06 ТВ Центр
+#EXTINF:-1 tvg-name="ТВ Центр" tvg-chno="7" group-title="ТВ",07 ТВ Центр
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Спас" tvg-chno="7" group-title="ТВ",07 Спас
+#EXTINF:-1 tvg-name="Спас" tvg-chno="8" group-title="ТВ",08 Спас
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 tvg-name="Звезда" tvg-chno="8" group-title="ТВ",08 Звезда
-https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
-#EXTINF:-1 tvg-name="Мир" tvg-chno="9" group-title="ТВ",09 Мир
+#EXTINF:-1 tvg-name="Звезда HD" tvg-chno="9" group-title="ТВ",09 Звезда HD
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1 tvg-name="Мир HD" tvg-chno="10" group-title="ТВ",10 Мир HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 tvg-name="Солнце" tvg-chno="10" group-title="ТВ",10 Солнце
+#EXTINF:-1 tvg-name="ТНТ" tvg-chno="11" group-title="ТВ",11 ТНТ
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 tvg-name="Солнце" tvg-chno="12" group-title="ТВ",12 Солнце
 http://tv.mediacdn.ru/live/solntse/playlist_1000k.m3u8
-#EXTINF:-1 tvg-name="РБК" tvg-chno="11" group-title="ТВ",11 РБК
+#EXTINF:-1 tvg-name="РБК HD" tvg-chno="13" group-title="ТВ",13 РБК HD
 https://online-video.rbc.ru/online2/rbctv.m3u8
-#EXTINF:-1 tvg-name="Известия" tvg-chno="12" group-title="ТВ",12 Известия
+#EXTINF:-1 tvg-name="Известия HD" tvg-chno="14" group-title="ТВ",14 Известия HD
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1 tvg-name="Москва 24" tvg-chno="13" group-title="ТВ",13 Москва 24
-https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
-#EXTINF:-1 tvg-name="Мир 24" tvg-chno="14" group-title="ТВ",14 Мир 24
+#EXTINF:-1 tvg-name="Москва 24 HD" tvg-chno="15" group-title="ТВ",15 Москва 24 HD
+https://stream.smotrim.ru/hls/givc8/playlist_5.m3u8
+#EXTINF:-1 tvg-name="Мир 24 HD" tvg-chno="16" group-title="ТВ",16 Мир 24 HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 tvg-name="360°" tvg-chno="15" group-title="ТВ",15 360°
+#EXTINF:-1 tvg-name="360° HD" tvg-chno="17" group-title="ТВ",17 360° HD
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="360° Новости" tvg-chno="16" group-title="ТВ",16 360° Новости
+#EXTINF:-1 tvg-name="360° Новости" tvg-chno="18" group-title="ТВ",18 360° Новости
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Санкт-Петербург" tvg-chno="17" group-title="ТВ",17 Санкт-Петербург
+#EXTINF:-1 tvg-name="Санкт-Петербург" tvg-chno="19" group-title="ТВ",19 Санкт-Петербург
 https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
-#EXTINF:-1 tvg-name="Москва Доверие" tvg-chno="18" group-title="ТВ",18 Москва Доверие
+#EXTINF:-1 tvg-name="Москва Доверие" tvg-chno="20" group-title="ТВ",20 Москва Доверие
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
-#EXTINF:-1 tvg-name="НТВ Сериал" tvg-chno="19" group-title="ТВ",19 НТВ Сериал
+#EXTINF:-1 tvg-name="НТВ Сериал" tvg-chno="21" group-title="ТВ",21 НТВ Сериал
 https://cdn.ntv.ru/th_serial/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-name="НТВ Хит" tvg-chno="20" group-title="ТВ",20 НТВ Хит
+#EXTINF:-1 tvg-name="НТВ Хит" tvg-chno="22" group-title="ТВ",22 НТВ Хит
 https://cdn.ntv.ru/th_hit/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-name="НТВ Право" tvg-chno="21" group-title="ТВ",21 НТВ Право
+#EXTINF:-1 tvg-name="НТВ Право" tvg-chno="23" group-title="ТВ",23 НТВ Право
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
-#EXTINF:-1 tvg-name="НТВ Стиль" tvg-chno="22" group-title="ТВ",22 НТВ Стиль
+#EXTINF:-1 tvg-name="НТВ Стиль" tvg-chno="24" group-title="ТВ",24 НТВ Стиль
 https://cdn.ntv.ru/th_style/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-name="Неизвестная Россия" tvg-chno="23" group-title="ТВ",23 Неизвестная Россия
+#EXTINF:-1 tvg-name="Неизвестная Россия" tvg-chno="25" group-title="ТВ",25 Неизвестная Россия
 https://cdn.ntv.ru/unknown_russia/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-name="Смотрим 100% Сериал" tvg-chno="24" group-title="ТВ",24 Смотрим 100% Сериал
+#EXTINF:-1 tvg-name="Смотрим 100% Сериал" tvg-chno="26" group-title="ТВ",26 Смотрим 100% Сериал
 https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 tvg-name="Смотрим 100% Классика" tvg-chno="25" group-title="ТВ",25 Смотрим 100% Классика
+#EXTINF:-1 tvg-name="Смотрим 100% Классика" tvg-chno="27" group-title="ТВ",27 Смотрим 100% Классика
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-#EXTINF:-1 tvg-name="Смотрим 100% Любовь" tvg-chno="26" group-title="ТВ",26 Смотрим 100% Любовь
+#EXTINF:-1 tvg-name="Смотрим 100% Любовь" tvg-chno="28" group-title="ТВ",28 Смотрим 100% Любовь
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
-#EXTINF:-1 tvg-name="Смотрим 100% Факты" tvg-chno="27" group-title="ТВ",27 Смотрим 100% Факты
+#EXTINF:-1 tvg-name="Смотрим 100% Факты" tvg-chno="29" group-title="ТВ",29 Смотрим 100% Факты
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
-#EXTINF:-1 tvg-name="Смотрим 100% Детское" tvg-chno="28" group-title="ТВ",28 Смотрим 100% Детское
+#EXTINF:-1 tvg-name="Смотрим 100% Детское" tvg-chno="30" group-title="ТВ",30 Смотрим 100% Детское
 https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
-#EXTINF:-1 tvg-name="Большая Азия" tvg-chno="29" group-title="ТВ",29 Большая Азия
+#EXTINF:-1 tvg-name="Большая Азия" tvg-chno="31" group-title="ТВ",31 Большая Азия
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="RT Документальный" tvg-chno="30" group-title="ТВ",30 RT Документальный
+#EXTINF:-1 tvg-name="RT Документальный" tvg-chno="32" group-title="ТВ",32 RT Документальный
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 tvg-name="FON Music" tvg-chno="31" group-title="ТВ",31 FON Music
+#EXTINF:-1 tvg-name="FON Music" tvg-chno="33" group-title="ТВ",33 FON Music
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
-#EXTINF:-1 tvg-name="РТР Планета Азия" tvg-chno="32" group-title="ТВ",32 РТР Планета Азия
+#EXTINF:-1 tvg-name="РТР Планета Азия" tvg-chno="34" group-title="ТВ",34 РТР Планета Азия
 https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
