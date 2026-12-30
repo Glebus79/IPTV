@@ -1,69 +1,27 @@
-#EXTM3U url-tvg="https://epgx.net/epg.xml.gz" x-tvg-url="https://epgx.net/epg.xml.gz"
-#EXTINF:-1 tvg-id="pervy" tvg-logo="https://abc.doas.top/picons/pervy.png" tvg-name="Первый канал HD" tvg-chno="1" group-title="ТВ",01 Первый канал HD
+#EXTM3U
+#EXTINF:-1 tvg-id="pervy" tvg-logo="https://abc.doas.top/picons/pervy.png" tvg-name="Первый канал" tvg-chno="1" group-title="Федеральные",Первый канал
 https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://abc.doas.top/picons/rossia1.png" tvg-name="Россия 1 HD" tvg-chno="2" group-title="ТВ",02 Россия 1 HD
+#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://abc.doas.top/picons/rossia1.png" tvg-name="Россия 1" tvg-chno="2" group-title="Федеральные",Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
-#EXTINF:-1 tvg-id="ntv" tvg-logo="https://abc.doas.top/picons/ntv.png" tvg-name="НТВ HD" tvg-chno="3" group-title="ТВ",03 НТВ HD
+#EXTINF:-1 tvg-id="ntv" tvg-logo="https://abc.doas.top/picons/ntv.png" tvg-name="НТВ" tvg-chno="4" group-title="Федеральные",НТВ
 https://cdn.ntv.ru/ntv0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="kultura" tvg-logo="https://abc.doas.top/picons/kultura.png" tvg-name="Россия Культура HD" tvg-chno="4" group-title="ТВ",04 Россия Культура HD
+#EXTINF:-1 tvg-id="kultura" tvg-logo="https://abc.doas.top/picons/kultura.png" tvg-name="Россия Культура" tvg-chno="6" group-title="Федеральные",Россия Культура
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://abc.doas.top/picons/rossia-24.png" tvg-name="Россия 24 HD" tvg-chno="5" group-title="ТВ",05 Россия 24 HD
+#EXTINF:-1 tvg-id="rossia-24" tvg-logo="https://abc.doas.top/picons/rossia-24.png" tvg-name="Россия 24" tvg-chno="7" group-title="Федеральные",Россия 24
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1 tvg-id="karusel" tvg-logo="https://abc.doas.top/picons/karusel.png" tvg-name="Карусель" tvg-chno="6" group-title="ТВ",06 Карусель
+#EXTINF:-1 tvg-id="karusel" tvg-logo="https://abc.doas.top/picons/karusel.png" tvg-name="Карусель" tvg-chno="8" group-title="Федеральные",Карусель
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
-#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://abc.doas.top/picons/tvcentr.png" tvg-name="ТВ Центр" tvg-chno="7" group-title="ТВ",07 ТВ Центр
+#EXTINF:-1 tvg-id="tvcentr" tvg-logo="https://abc.doas.top/picons/tvcentr.png" tvg-name="ТВ Центр" tvg-chno="10" group-title="Федеральные",ТВ Центр
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="spas" tvg-logo="https://abc.doas.top/picons/spas.png" tvg-name="Спас" tvg-chno="8" group-title="ТВ",08 Спас
+#EXTINF:-1 tvg-id="rentv" tvg-logo="https://abc.doas.top/picons/rentv.png" tvg-name="РЕН ТВ" tvg-chno="11" group-title="Федеральные",РЕН ТВ
+http://185.23.80.23:8080/REN/index.m3u8
+#EXTINF:-1 tvg-id="spas" tvg-logo="https://abc.doas.top/picons/spas.png" tvg-name="Спас" tvg-chno="12" group-title="Федеральные",Спас
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://abc.doas.top/picons/zvezda.png" tvg-name="Звезда HD" tvg-chno="9" group-title="ТВ",09 Звезда HD
+#EXTINF:-1 tvg-id="domashny" tvg-logo="https://abc.doas.top/picons/domashny.png" tvg-name="Домашний" tvg-chno="14" group-title="Федеральные",Домашний
+https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:-1 tvg-id="zvezda" tvg-logo="https://abc.doas.top/picons/zvezda.png" tvg-name="Звезда" tvg-chno="17" group-title="Федеральные",Звезда
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
-#EXTINF:-1 tvg-id="mir" tvg-logo="https://abc.doas.top/picons/mir.png" tvg-name="Мир HD" tvg-chno="10" group-title="ТВ",10 Мир HD
+#EXTINF:-1 tvg-id="mir" tvg-logo="https://abc.doas.top/picons/mir.png" tvg-name="Мир" tvg-chno="18" group-title="Федеральные",Мир
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="tnt" tvg-logo="https://abc.doas.top/picons/tnt.png" tvg-name="ТНТ" tvg-chno="11" group-title="ТВ",11 ТНТ
-https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1 tvg-id="solnce" tvg-logo="https://abc.doas.top/picons/solnce.png" tvg-name="Солнце" tvg-chno="12" group-title="ТВ",12 Солнце
-http://tv.mediacdn.ru/live/solntse/playlist_1000k.m3u8
-#EXTINF:-1 tvg-id="rbk" tvg-logo="https://abc.doas.top/picons/rbk.png" tvg-name="РБК HD" tvg-chno="13" group-title="ТВ",13 РБК HD
-https://online-video.rbc.ru/online2/rbctv.m3u8
-#EXTINF:-1 tvg-id="izvestia" tvg-logo="https://abc.doas.top/picons/izvestia.png" tvg-name="Известия HD" tvg-chno="14" group-title="ТВ",14 Известия HD
-http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://abc.doas.top/picons/moskva-24.png" tvg-name="Москва 24 HD" tvg-chno="15" group-title="ТВ",15 Москва 24 HD
-https://stream.smotrim.ru/hls/givc8/playlist_5.m3u8
-#EXTINF:-1 tvg-id="mir-24" tvg-logo="https://abc.doas.top/picons/mir24.png" tvg-name="Мир 24 HD" tvg-chno="16" group-title="ТВ",16 Мир 24 HD
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="360-podmoskovie" tvg-logo="https://abc.doas.top/picons/360-podmoskovie.png" tvg-name="360° HD" tvg-chno="17" group-title="ТВ",17 360° HD
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="360-news" tvg-logo="https://abc.doas.top/picons/360-news.png" tvg-name="360° Новости" tvg-chno="18" group-title="ТВ",18 360° Новости
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="sankt-peterburg" tvg-logo="https://abc.doas.top/picons/sankt-peterburg.png" tvg-name="Санкт-Петербург" tvg-chno="19" group-title="ТВ",19 Санкт-Петербург
-https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
-#EXTINF:-1 tvg-id="doverie" tvg-logo="https://abc.doas.top/picons/doverie.png" tvg-name="Москва Доверие" tvg-chno="20" group-title="ТВ",20 Москва Доверие
-https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
-#EXTINF:-1 tvg-id="ntv-serial" tvg-logo="https://abc.doas.top/picons/ntv-serial.png" tvg-name="НТВ Сериал" tvg-chno="21" group-title="ТВ",21 НТВ Сериал
-https://cdn.ntv.ru/th_serial/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://abc.doas.top/picons/ntv-xit.png" tvg-name="НТВ Хит" tvg-chno="22" group-title="ТВ",22 НТВ Хит
-https://cdn.ntv.ru/th_hit/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="https://abc.doas.top/picons/ntv-pravo.png" tvg-name="НТВ Право" tvg-chno="23" group-title="ТВ",23 НТВ Право
-https://cdn.ntv.ru/th_pravo/playlist.m3u8
-#EXTINF:-1 tvg-id="ntv-style" tvg-logo="https://abc.doas.top/picons/ntv-style.png" tvg-name="НТВ Стиль" tvg-chno="24" group-title="ТВ",24 НТВ Стиль
-https://cdn.ntv.ru/th_style/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-id="neizvestnaya-rosia" tvg-logo="https://abc.doas.top/picons/neizvestnaya-rosia.png" tvg-name="Неизвестная Россия" tvg-chno="25" group-title="ТВ",25 Неизвестная Россия
-https://cdn.ntv.ru/unknown_russia/tracks-v2a1/mono.m3u8
-#EXTINF:-1 tvg-id="smotrim-100-serial" tvg-logo="https://abc.doas.top/picons/smotrim-100-serial.png" tvg-name="Смотрим 100% Сериал" tvg-chno="26" group-title="ТВ",26 Смотрим 100% Сериал
-https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 tvg-id="smotrim-100-klassika" tvg-logo="https://abc.doas.top/picons/smotrim-100-klassika.png" tvg-name="Смотрим 100% Классика" tvg-chno="27" group-title="ТВ",27 Смотрим 100% Классика
-https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
-#EXTINF:-1 tvg-id="smotrim-100-lubov" tvg-logo="https://abc.doas.top/picons/smotrim-100-lubov.png" tvg-name="Смотрим 100% Любовь" tvg-chno="28" group-title="ТВ",28 Смотрим 100% Любовь
-https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
-#EXTINF:-1 tvg-id="smotrim-100-fakty" tvg-logo="https://abc.doas.top/picons/smotrim-100-fakty.png" tvg-name="Смотрим 100% Факты" tvg-chno="29" group-title="ТВ",29 Смотрим 100% Факты
-https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
-#EXTINF:-1 tvg-id="smotrim-100-detskoe" tvg-logo="https://abc.doas.top/picons/smotrim-100-detskoe.png" tvg-name="Смотрим 100% Детское" tvg-chno="30" group-title="ТВ",30 Смотрим 100% Детское
-https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
-#EXTINF:-1 tvg-id="bolshaya-azia" tvg-logo="https://abc.doas.top/picons/bolshaya-azia.png" tvg-name="Большая Азия" tvg-chno="31" group-title="ТВ",31 Большая Азия
-https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="rtd-ru" tvg-logo="https://abc.doas.top/picons/rtd-ru.png" tvg-name="RT Документальный" tvg-chno="32" group-title="ТВ",32 RT Документальный
-https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 tvg-id="tnt-music" tvg-logo="https://abc.doas.top/picons/tnt-music.png" tvg-name="FON Music" tvg-chno="33" group-title="ТВ",33 FON Music
-https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
-#EXTINF:-1 tvg-id="rtr-planeta-azia" tvg-logo="https://abc.doas.top/picons/rtr-planeta-azia.png" tvg-name="РТР Планета Азия" tvg-chno="34" group-title="ТВ",34 РТР Планета Азия
-https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
+#EXTINF:-1 tvg-id="tnt" tvg-logo="https://abc.doas.top/picons/tnt.png" tvg-name="ТНТ" tvg-chno="19" group-title="Федеральные",ТНТ
+https://streaming.televizor24.cc/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
