@@ -23,5 +23,3 @@ https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://abc.doas.top/picons/mir.png" tvg-name="Мир" tvg-chno="18" group-title="Федеральные",Мир
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="tnt" tvg-logo="https://abc.doas.top/picons/tnt.png" tvg-name="ТНТ" tvg-chno="19" group-title="Федеральные",ТНТ
-https://streaming.televizor24.cc/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
