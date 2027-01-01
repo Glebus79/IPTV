@@ -23,3 +23,19 @@ https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 tvg-id="mir" tvg-logo="https://abc.doas.top/picons/mir.png" tvg-name="Мир" tvg-chno="18" group-title="Федеральные",Мир
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="rbk" tvg-logo="https://abc.doas.top/picons/rbk.png" tvg-name="РБК" tvg-chno="21" group-title="Новости",РБК
+http://online-video.rbc.ru/online2/rbctv.m3u8
+#EXTINF:-1 tvg-id="izvestia" tvg-logo="https://i.imgur.com/r5HzA6J.png" tvg-name="Известия" tvg-chno="22" group-title="Новости",Известия
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://abc.doas.top/picons/moskva-24.png" tvg-name="Москва 24" tvg-chno="23" group-title="Новости",Москва 24
+https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
+#EXTINF:-1 tvg-id="360" tvg-logo="https://i.imgur.com/VTJqdoX.png" tvg-name="360°" tvg-chno="24" group-title="Новости",360°
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1.m3u8
+#EXTINF:-1 tvg-id="tv-brics" tvg-logo="https://abc.doas.top/picons/tv-brics.png" tvg-name="TV BRICS" tvg-chno="25" group-title="Новости",TV BRICS
+https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
+#EXTINF:-1 tvg-id="big-asia" tvg-logo="https://i.imgur.com/vruuPKF.png" tvg-name="Большая Азия" tvg-chno="26" group-title="Познавательные",Большая Азия
+http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="chestny-detektiv" tvg-logo="https://abc.doas.top/picons/chestny-detektiv.png" tvg-name="Смотрим: Честный детектив" tvg-chno="27" group-title="Познавательные",Смотрим: Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="perviy-otdel" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/perv_otdel_llive.jpg" tvg-name="Первый отдел" tvg-chno="28" group-title="Сериалы",Первый отдел
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
